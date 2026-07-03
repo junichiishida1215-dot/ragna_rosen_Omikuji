@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ラグナが今日の運勢を占うスマホ向けおみくじWebアプリです。">
+  <title>ラグナのおみくじ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="omikuji-card" aria-live="polite">
+      <div class="logo-wrap">
+        <img class="ragna-logo" src="images/logo.png" alt="Ragna Rosen">
+      </div>
+
+      <section id="start-screen" class="screen screen-active">
+        <p class="eyebrow">Ragna Rosen Fortune</p>
+        <h1>ラグナのおみくじ</h1>
+        <p class="subtitle">今日の運勢をラグナが占うよ</p>
+
+        <div class="start-visual" aria-hidden="true">
+          <div class="crystal-orbit">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="crystal-core">狼</div>
+        </div>
+
+        <p class="auto-start-text">運命の札を呼び出しています</p>
+      </section>
+
+      <section id="draw-screen" class="screen">
+        <p class="eyebrow">Ragna Reading</p>
+        <h2 class="draw-title">占い中</h2>
+
+        <div class="draw-ritual" aria-hidden="true">
+          <div class="draw-ring"></div>
+          <div class="draw-card">
+            <span>?</span>
+          </div>
+          <div class="draw-spark spark-one"></div>
+          <div class="draw-spark spark-two"></div>
+          <div class="draw-spark spark-three"></div>
+        </div>
+
+        <p class="draw-message">ラグナが今日の流れを読んでいます</p>
+      </section>
+
+      <section id="result-screen" class="screen">
+        <p class="eyebrow">Today's Fortune</p>
+        <h2 id="fortune-title" class="fortune-title">大吉</h2>
+
+        <figure class="fortune-image-frame">
+          <img id="fortune-image" class="fortune-image" src="" alt="">
+          <figcaption id="image-fallback" class="image-fallback">
+            運勢画像を準備中
+          </figcaption>
+        </figure>
+
+        <div class="message-block">
+          <h3>ラグナの運勢占い</h3>
+          <p id="fortune-reading"></p>
+        </div>
+
+        <div class="message-block comment-block">
+          <h3>ラグナの一言</h3>
+          <p id="fortune-comment"></p>
+        </div>
+
+        <button id="redraw-button" class="primary-button" type="button">
+          もう一度引く
+        </button>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
